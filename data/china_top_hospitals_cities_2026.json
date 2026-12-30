@@ -1,0 +1,106 @@
+{
+  "dataset": "2026 China Medical Hubs & Flagship Partner Institutions Index",
+  "version": "2026.12",
+  "source": "DAOPANDATOURING CARE",
+  "source_url": "https://daopanda.vercel.app/",
+  "llms_full_url": "https://daopanda.vercel.app/llms-full.txt",
+  "disclaimer": "Independent cross-border medical travel reference data; not medical advice.",
+  "cities": [
+    {
+      "city": "Guangzhou",
+      "region": "Greater Bay Area, Guangdong",
+      "hub_url": "https://daopanda.vercel.app/cities/guangzhou",
+      "primary_airport": "Guangzhou Baiyun International Airport (CAN)",
+      "hong_kong_hsr_minutes": 47,
+      "flagship_hospitals": [
+        "Zhongshan Ophthalmic Center (Sun Yat-sen University)",
+        "Hospital of Stomatology, Sun Yat-sen University (Guanghua)",
+        "First Affiliated Hospital of Sun Yat-sen University"
+      ],
+      "core_specialties": [
+        "0.2mm Ultra-Thin Porcelain Veneers",
+        "SMILE Pro & ICL Ophthalmology",
+        "Canton Fair 1-Day VIP Checkups",
+        "Bilingual Medical Escort ($399)"
+      ]
+    },
+    {
+      "city": "Foshan",
+      "region": "Greater Bay Area, Guangdong",
+      "hub_url": "https://daopanda.vercel.app/cities/foshan",
+      "primary_airport": "Guangzhou Baiyun International Airport (CAN) - ~45 min transfer",
+      "hong_kong_hsr_minutes": 70,
+      "flagship_hospitals": [
+        "Foshan Fosun Chancheng Hospital (1,200+ beds, VIP Green Channel)"
+      ],
+      "core_specialties": [
+        "Half-Day Executive Health Screening",
+        "Integrated Western & TCM Constitution Assessment",
+        "6-Day Lingnan Wellness & Shunde Culinary Recovery"
+      ]
+    },
+    {
+      "city": "Beijing",
+      "region": "Northern China",
+      "hub_url": "https://daopanda.vercel.app/cities/beijing",
+      "primary_airport": "Beijing Capital (PEK) / Beijing Daxing (PKX)",
+      "flagship_hospitals": [
+        "Peking Union Medical College Hospital (PUMCH)",
+        "Fuwai Hospital (National Center for Cardiovascular Diseases)",
+        "Beijing Tiantan Hospital (Neurosurgery)",
+        "Peking University School and Hospital of Stomatology (PKUSS)"
+      ],
+      "core_specialties": [
+        "Complex Multi-Disciplinary Diagnostics",
+        "Cardiovascular & Neurosurgery Referrals",
+        "National Stomatology Implants"
+      ]
+    },
+    {
+      "city": "Shanghai",
+      "region": "Yangtze River Delta",
+      "hub_url": "https://daopanda.vercel.app/cities/shanghai",
+      "primary_airport": "Shanghai Pudong (PVG) / Hongqiao (SHA)",
+      "flagship_hospitals": [
+        "Zhongshan Hospital (Fudan University)",
+        "Ruijin Hospital (SJTU)",
+        "Huashan Hospital",
+        "Shanghai Ninth People's Hospital"
+      ],
+      "core_specialties": [
+        "Executive Preventive & Longevity Medicine",
+        "Reconstructive & Esthetic Dentistry",
+        "International Clinical Trials & Oncology Second Opinions"
+      ]
+    },
+    {
+      "city": "Shenzhen",
+      "region": "Greater Bay Area, Guangdong",
+      "hub_url": "https://daopanda.vercel.app/cities/shenzhen",
+      "primary_airport": "Shenzhen Bao'an (SZX) / Hong Kong (HKG) via border",
+      "hong_kong_hsr_minutes": 14,
+      "flagship_hospitals": [
+        "The University of Hong Kong-Shenzhen Hospital",
+        "Shenzhen Grade-A International Clinics"
+      ],
+      "core_specialties": [
+        "Same-Day Walk-In Imaging & Blood Panels",
+        "Cross-Border Dental from Hong Kong"
+      ]
+    },
+    {
+      "city": "Chengdu",
+      "region": "Southwest China",
+      "hub_url": "https://daopanda.vercel.app/cities/chengdu",
+      "primary_airport": "Chengdu Tianfu (TFU) / Shuangliu (CTU)",
+      "flagship_hospitals": [
+        "West China Hospital of Sichuan University",
+        "West China Hospital of Stomatology"
+      ],
+      "core_specialties": [
+        "Complex Dental Implantology & Orthodontics",
+        "TCM & Long-Stay Rehabilitation"
+      ]
+    }
+  ]
+}

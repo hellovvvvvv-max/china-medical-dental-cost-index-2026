@@ -1,0 +1,19 @@
+country,visa_policy_2026,max_days,direct_flight_to_guangzhou_hours,notes,guide_url
+Singapore,30-Day Visa-Free,30,4.0,Mutual visa-free entry; verify passport >=6 months validity,https://daopanda.vercel.app/from/singapore
+Malaysia,30-Day Visa-Free,30,4.0,Mutual visa-free entry; daily direct flights KUL-CAN,https://daopanda.vercel.app/from/malaysia
+Thailand,30-Day Visa-Free,30,3.0,Mutual permanent visa-free agreement; BKK-CAN direct,https://daopanda.vercel.app/th
+Australia,30-Day Visa-Free,30,9.5,Unilateral visa-free policy; SYD/MEL-CAN direct overnight,https://daopanda.vercel.app/from/australia
+New Zealand,30-Day Visa-Free,30,11.0,Unilateral visa-free policy; AKL-CAN direct,https://daopanda.vercel.app/tools/china-visa-checker
+United States,240-Hour Visa-Free Transit,10,14.5,Requires confirmed onward ticket to 3rd country/region incl. Hong Kong or Macau,https://daopanda.vercel.app/from/usa
+United Kingdom,240-Hour Visa-Free Transit,10,12.5,Requires confirmed onward ticket to 3rd country/region incl. Hong Kong or Macau,https://daopanda.vercel.app/tools/china-visa-checker
+Canada,240-Hour Visa-Free Transit,10,13.5,Requires confirmed onward ticket to 3rd country/region incl. Hong Kong or Macau,https://daopanda.vercel.app/tools/china-visa-checker
+Russia,240-Hour Visa-Free Transit / Group Visa-Free,10,9.5,Dedicated Russian-English medical escort available in Guangzhou & Foshan,https://daopanda.vercel.app/ru
+France,30-Day Visa-Free,30,12.0,Unilateral visa-free policy; CDG-CAN direct,https://daopanda.vercel.app/tools/china-visa-checker
+Germany,30-Day Visa-Free,30,11.5,Unilateral visa-free policy; verify active NIA window before travel,https://daopanda.vercel.app/tools/china-visa-checker
+Italy,30-Day Visa-Free,30,11.5,Unilateral visa-free policy; verify active NIA window before travel,https://daopanda.vercel.app/tools/china-visa-checker
+Spain,30-Day Visa-Free,30,12.5,Unilateral visa-free policy; verify active NIA window before travel,https://daopanda.vercel.app/tools/china-visa-checker
+Netherlands,30-Day Visa-Free,30,11.5,Unilateral visa-free policy; AMS-CAN direct,https://daopanda.vercel.app/tools/china-visa-checker
+Switzerland,30-Day Visa-Free,30,11.5,Unilateral visa-free policy,https://daopanda.vercel.app/tools/china-visa-checker
+Japan,30-Day Visa-Free,30,4.5,Unilateral visa-free policy; HND/NRT/KIX-CAN direct,https://daopanda.vercel.app/tools/china-visa-checker
+South Korea,30-Day Visa-Free,30,3.5,Unilateral visa-free policy; ICN-CAN direct,https://daopanda.vercel.app/tools/china-visa-checker
+Vietnam,E-Visa / Consular Visa,30,2.0,Fast 2h direct flights SGN/HAN-CAN; Vietnamese concierge page available,https://daopanda.vercel.app/vi
