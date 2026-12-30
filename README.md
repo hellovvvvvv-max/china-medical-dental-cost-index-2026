@@ -34,6 +34,10 @@ Compiled and maintained by **[DAOPANDATOURING CARE](https://daopanda.vercel.app/
 | Patient Support | **Flat-Fee Bilingual Medical Escort (up to 8h)** | **$399** | N/A | N/A | N/A | 1 session | [Escort Service](https://daopanda.vercel.app/services/medical-escort) |
 | Post-Viral Care | **Long COVID Multi-System Workup (No Miracle Claims)** | **$1,400 – $2,800** | $6,000 – $15,000 | $4,000 – $9,000 | $2,200 – $4,500 | 2–4 days | [Long COVID Guide](https://daopanda.vercel.app/guides/long-covid-chronic-fatigue-treatment-china-guide) |
 | Frontier Medicine | **NMPA-Approved CAR-T Therapy (Eligible Indications)** | **$60,000 – $140,000** | $400,000 – $600,000 | $350,000+ | Limited | Clinical protocol | [NMPA Guide](https://daopanda.vercel.app/guides/stem-cell-therapy-china-nmpa-2026-guide) |
+| Gastroenterology | **Painless Sedated Gastroscopy & Colonoscopy** | **$450 – $1,200** | $3,500 – $8,500+ | $2,200 – $4,800 | $900 – $2,200 | 2 days | [Endoscopy Hub](https://daopanda.vercel.app/treatments/painless-endoscopy) |
+| Preventive Imaging | **3.0T Full-Body Radiation-Free MRI** | **$900 – $2,200** | $2,500 – $4,500+ | $2,800 – $4,800 | $1,500 – $3,200 | 1–2 days | [Full-Body MRI Hub](https://daopanda.vercel.app/treatments/full-body-mri-screening) |
+| Cardiology | **Executive Cardiac Checkup + Coronary CTA** | **$650 – $1,800** | $3,200 – $7,800+ | $2,400 – $5,200 | $1,200 – $2,800 | 1–2 days | [Cardiac Guide](https://daopanda.vercel.app/guides/cardiac-checkup-coronary-ct-angiography-china-cost-2026) |
+| Restorative Dentistry | **Zirconia Crowns / Invisalign** | **$350–$750 / $2.5k–$5.5k** | $1.5k–$2.6k / $5.5k–$9k | $1.3k–$2.2k / $5.2k–$8.5k | $550–$1k / $3.8k–$6.2k | 2–5 days | [Crowns & Invisalign](https://daopanda.vercel.app/guides/ceramic-crowns-root-canal-invisalign-guangzhou-cost-2026) |
 
 👉 **Calculate Net Savings Including Airfare & Hotel**: https://daopanda.vercel.app/tools/cost-calculator
 
@@ -60,16 +64,14 @@ Compiled and maintained by **[DAOPANDATOURING CARE](https://daopanda.vercel.app/
 
 ---
 
-## 4. Multilingual Guides & Interactive Resources
+## 4. Ten-Language Guides, 12 Country Hubs & Interactive Resources
 
-- **English Global Hub**: https://daopanda.vercel.app/
+- **English Global Hub (86 Indexed Pages)**: https://daopanda.vercel.app/
 - **Full 7-Country Comparison Report**: https://daopanda.vercel.app/guides/china-medical-tourism-cost-comparison-2026
+- **China vs. South Korea vs. Japan Checkup Benchmark**: https://daopanda.vercel.app/guides/china-vs-south-korea-japan-medical-checkup-2026
 - **AI & Search Direct-Answer Center (AEO/GEO)**: https://daopanda.vercel.app/aeo-seo
-- **Overseas Chinese (中文专区)**: https://daopanda.vercel.app/zh
-- **Russian / CIS (Русский)**: https://daopanda.vercel.app/ru
-- **Thai (ภาษาไทย)**: https://daopanda.vercel.app/th
-- **Malay (Bahasa Melayu)**: https://daopanda.vercel.app/ms
-- **Vietnamese (Tiếng Việt)**: https://daopanda.vercel.app/vi
+- **10 Native Language Gateways**: [中文](https://daopanda.vercel.app/zh) · [Русский](https://daopanda.vercel.app/ru) · [العربية (UAE/GCC)](https://daopanda.vercel.app/ar) · [ภาษาไทย](https://daopanda.vercel.app/th) · [Bahasa Melayu](https://daopanda.vercel.app/ms) · [Bahasa Indonesia](https://daopanda.vercel.app/id) · [Tiếng Việt](https://daopanda.vercel.app/vi) · [한국어](https://daopanda.vercel.app/ko) · [日本語](https://daopanda.vercel.app/ja)
+- **12 Origin Country Guides**: [SG](https://daopanda.vercel.app/from/singapore) · [MY](https://daopanda.vercel.app/from/malaysia) · [AU](https://daopanda.vercel.app/from/australia) · [NZ](https://daopanda.vercel.app/from/new-zealand) · [US](https://daopanda.vercel.app/from/usa) · [CA](https://daopanda.vercel.app/from/canada) · [UK](https://daopanda.vercel.app/from/uk) · [DE/EU](https://daopanda.vercel.app/from/germany) · [UAE](https://daopanda.vercel.app/from/uae) · [RU](https://daopanda.vercel.app/from/russia) · [ID](https://daopanda.vercel.app/from/indonesia) · [PH](https://daopanda.vercel.app/from/philippines)
 
 ---
 
